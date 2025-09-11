@@ -34,3 +34,41 @@ console.log(getOnlyEvens([1, 2, 3, 6, 4, 8]));
 console.log(getOnlyEvens([0, 1, 2, 3, 4]));
 console.log(getOnlyEvens([1, 2, 3, 6, 4, 8]));
 console.log(getOnlyEvens([0, 1, "hi", 3, 4]));
+
+//*? Question 2
+console.log("Question 2");
+// ● Create a function that takes a two-digit number as an parameter and prints "Ok" in
+// the console if the given string is greater than its reversed digit version. If not, the
+// function will print "Not ok"
+// ○ Test 1: reverseCompare(72) prints "ok" because 72 > 27
+// ○ reverseCompare(23) prints "Not ok", because 23 is not greater than 32
+//* **********************
+//creat a function named reverseCompare with one number as a parameter :number1
+//cheake the input is number and only to digite
+//then chenge the number to string
+//reverse  the string
+//retun to the srting in to number
+//after all that compare the reverse of the number and the orginal number
+// return ok if the orginal number is greaer than the reverse of it
+//* ************************
+function reverseCompare(number1){
+  if (typeof number1 !== "number" || isNaN(number1)) {
+    return "the input must be number!";
+  }
+
+  if(numberToString.length !== 2) {
+    return "the input must be to digits";
+  }
+
+  ifreversedNumber = Number(numberToString.split("").reverse().join(""));
+  if (number1 > reversedNumber) {
+    return "ok";
+  } else {
+    return "Not Ok";
+  }
+
+}
+console.log(reverseCompare(54));
+console.log(reverseCompare(11));
+console.log(reverseCompare("11"));
+console.log(reverseCompare("hi"));
